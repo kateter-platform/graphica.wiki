@@ -25,6 +25,11 @@ a.add(c);
 a.run();
 ```
 
+Output:
+
+![image](https://github.com/kateter-platform/graphica/assets/113468143/ba192588-bb1a-4a07-98ea-99d9073eda05)
+
+
 A small sidenote is that all the components are preceeded by a `Graphica`, like the `Graphica.Graphica` and the `Graphica.Plot`. This is due to the package name being Graphica, and may not be needed in the future.
 
 The first component we create we call `a` and is a `Graphica` component. This is our canvas, controls, and camera. The `document.body` will not be required as of the latest version, but may be required when you are reading this guide. It just references appending the canvas to the main part of the page you are working on. You don't really need to think much about this component unless you want to restrict the camera or zoom.
