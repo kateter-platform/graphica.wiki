@@ -9,6 +9,7 @@ This is how you would create a Plot component of sin(x);
 
 `const c = new Graphica.Plot("sin(x)");`
 
+Here we are assigning the Plot component to the variable named `c`.
 If you are familliar with python you will see there are some differences. Most notably the semicolons at the end and the `const` at the beginning. The `const` denotes we want to create a *constant* variable. It's not really important for the sake of this guide. Just remember that you will almost always use the `const` keyword to create Graphica components.
 
 Here is a short example of the entire script used to render a plot of `sin(x)`.
