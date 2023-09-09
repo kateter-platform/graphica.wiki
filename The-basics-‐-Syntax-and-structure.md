@@ -34,11 +34,11 @@ A small sidenote is that all the components are preceeded by a `Graphica`, like 
 
 The first component we create we call `a` and is a `Graphica` component. This is our canvas, controls, and camera. The `document.body` will not be required as of the latest version, but may be required when you are reading this guide. It just references appending the canvas to the main part of the page you are working on. You don't really need to think much about this component unless you want to restrict the camera or zoom.
 
-The second component is the `Grid` component, which is the numberline and x-y axis.
+The second component is the `Grid` component, which is the numberline and x-y axis. We call it b.
 
 Both of these components will be the same most of the time.
 
-The third component is the `Plot` component. There will be a separate entry going over it in more detail, but it takes a string as the function argument and tries to parse it into a function. In this case that is `sin(x)`, but it might as well have been `cos(x)`, or `x**2`.
+The third component is the `Plot` component with the name c. There will be a separate entry going over it in more detail, but it takes a string as the function argument and tries to parse it into a function. In this case that is `sin(x)`, but it might as well have been `cos(x)`, or `x**2`.
 
 The next 2 lines are for adding the components to our canvas. We call `a.add()` on the components we want to render into our canvas.
 In the future this may be extended to take an array, as writing `add()` for many components can be boring.
