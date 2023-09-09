@@ -40,6 +40,8 @@ Both of these components will be the same most of the time.
 
 The third component is the `Plot` component with the name c. There will be a separate entry going over it in more detail, but it takes a string as the function argument and tries to parse it into a function. In this case that is `sin(x)`, but it might as well have been `cos(x)`, or `x**2`.
 
+The variable names are really unimportant here, and you can call them whatever you want without any impact on the user.
+
 The next 2 lines are for adding the components to our canvas. We call `a.add()` on the components we want to render into our canvas.
 In the future this may be extended to take an array, as writing `add()` for many components can be boring.
 
