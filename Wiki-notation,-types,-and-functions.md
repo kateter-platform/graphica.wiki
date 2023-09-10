@@ -36,7 +36,7 @@ Here are some type notation that may be useful;
 
 * `number[]` denotes an array of numbers
 * `Array<number>` is the same as `number[]`
-* `[number]` is an array of length 1. Similarly, `[number, number] is an array of strictly length 2. Passing an array of length 1 or 3 will throw an error`
+* `[number]` is an array of length 1. Similarly, `[number, number]` is an array of strictly length 2. Passing an array of length 1 or 3 will throw an error`
 * `number | undefined` is to be interpreted as `number or undefined`, passing in either should work.
 * `[InputPosition,InputPosition,InputPosition,...InputPosition[]` is interpreted as an array of *at least* 3 InputPositions with no upper bound.
 
