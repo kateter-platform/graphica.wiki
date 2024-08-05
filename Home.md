@@ -6,5 +6,5 @@ Welcome to the graphica wiki!
 * [2 - Types and Interfaces](https://github.com/kateter-platform/graphica/wiki/2.1-Global-Types)
 * [3 - Components](https://github.com/kateter-platform/graphica/wiki/3.-Components)
 * [4 - GUI Components](https://github.com/kateter-platform/graphica/wiki/4.1-Slider)
-* [5 - Other](https://github.com/kateter-platform/graphica/wiki/5.-Other)
+* [5 - Other](https://github.com/kateter-platform/graphica/wiki/5.-Other-elements)
 * [6 - Examples](https://github.com/kateter-platform/graphica/wiki/5.-Examples)
